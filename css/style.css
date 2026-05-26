@@ -35,7 +35,7 @@ img {
 #end {
     width: 100px;
     display: block;
-    position: relative; /* Включаем возможность сдвига */
+    position: relative; 
     left: 50px;
 }
 img:hover {
