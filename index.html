@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="icon" href="assets/cursor.cur" sizes="any">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная викторина</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class = "quiz-container" id = "quiz">
+        <div id = "start">
+            <h1>Интерактивная викторина от Ники Цифер</h1>
+            <h2>Всего 10 вопросов</h2>
+            <button id="start-button" onclick="startQuiz()"><img src="assets/кнопка.png"></button>
+        </div>
+        <div class="body-quiz" style="display: none;">
+            <div class="progress-container" style="width: 100%; background-color: #ddd; border-radius: 10px; margin-bottom: 20px;">
+            <div id="progress-bar" style="width: 0%; height: 20px; background-color: #FF8A8A; border-radius: 10px; transition: width 0.3s;"></div>
+            </div>
+            <div class="question" id="question-text">
+                <label id="question"></label>
+            </div>
+            <div class="answers">
+                <div class="answer-option">
+                    <input type="radio" name="quiz-ans" id="opt1" value="0">
+                    <label for="opt1" id="label1">Вариант 1</label>
+                </div>
+
+                <div class="answer-option">
+                    <input type="radio" name="quiz-ans" id="opt2" value="1">
+                    <label for="opt2" id="label2">Вариант 2</label>
+                </div>
+
+                <div class="answer-option">
+                    <input type="radio" name="quiz-ans" id="opt3" value="2">
+                    <label for="opt3" id="label3">Вариант 3</label>
+                </div>
+            </div>
+            <button id="send-button" onclick="sendAnswer()"> <img src="assets/кнопка ответа.png" alt="">  </button>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

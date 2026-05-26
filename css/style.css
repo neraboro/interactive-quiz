@@ -1,0 +1,83 @@
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-image: radial-gradient(circle,#FF8A8A, #C98FBD);
+}
+#start {
+    border: 2px solid black;
+    padding: 30px;
+    border-radius: 50px;
+    color: #333333;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    background-color: whitesmoke;
+    
+}
+button {
+    background: transparent !important; 
+    border: 0 !important;              
+    outline: 0 !important;             
+    padding: 0 !important;            
+    margin: 0 !important;              
+    box-shadow: none !important;       
+    -webkit-tap-highlight-color: transparent;
+}
+
+img {
+    width:250px;
+
+}
+#end {
+    width: 100px;
+    display: block;
+    position: relative; /* Включаем возможность сдвига */
+    left: 50px;
+}
+img:hover {
+    transform: scale(1.05);
+}
+
+* {
+    cursor: url('../assets/cursor.cur'),auto;
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.answer-option {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 15px 20px;
+    border-radius: 20px;
+    border: 2px solid #FF8A8A;
+    display: flex;
+    align-items: center;
+}
+
+
+
+#quiz {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.7); 
+    padding: 40px;
+    border-radius: 40px; 
+    backdrop-filter: blur(10px); 
+    color: #444;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.body-quiz {
+    width: 600px;
+    min-height: 450px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
